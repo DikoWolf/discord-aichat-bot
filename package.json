@@ -1,0 +1,19 @@
+{
+  "name": "discord-ai-chatbot",
+  "version": "1.0.0",
+  "description": "Discord AI Chat Bot menggunakan Google Gemini",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": ["discord", "bot", "ai", "gemini", "chatbot"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "@google/generative-ai": "^0.2.1",
+    "dotenv": "^16.4.5",
+    "axios": "^1.6.7"
+  }
+}
